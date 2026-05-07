@@ -1,0 +1,207 @@
+ <!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width= device-width, initial-scale1.0">
+        <title>All Products - Sportscene</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+    </head>
+    <body>
+
+        <div class="header"> 
+        <div class="container">
+            <div class="navbar">
+        <div class="logo">
+            <img src="OIP logo sportscene.webp" width="125px">
+        </div>
+        <nav>
+            <ul id="MenuItems">
+                <li><a href="">Home</a></li>
+                <li><a href="">Product</a></li>
+                <li><a href="">About</a></li>
+                <li><a href="">Contact</a></li>
+                <li><a href="">Account</a></li>
+            </ul>
+        </nav>
+        <img src="cart.webp" width="30px" height="30px">
+        <img src="menu icon.webp" width="30px" height="30px" class="menu icon"
+        onclick="menutoggle()">
+     </div>
+     </div>
+     <!-------single product details----------->
+     
+
+     <div class="small-container single-prduct">
+        <div class="row">
+            <div class="footer-col-2">
+                <img src="formal shoe.png" width="50%" id="product-img">
+
+             <div class="small-img-row">
+                <div class="small-img-col">
+                    <img src="formal 2.png" with="10px" class="small-img">
+                </div>
+                <div class="small-img-row">
+                <div class="small-img-col">
+                    <img src="formal 3.png" with="10px" class="small-img">
+                </div>
+                 
+             </div>
+
+
+
+            </div>
+            <div class="footer-col-2">
+                <p>Home/Formal Shoe</p>
+                <h1>Formal Shoe/Men</h1>
+                <h4>R400.95</h4>
+                <select>
+                    <option>Select Size</option>
+                    <option>6</option>
+                    <option>7</option>
+                    <option>8</option>
+                    <option>9</option>
+                    <option>10</option>
+                </select>
+                <input type="number" value="1">
+                <a href="" class="btn">Add to Cart</a>
+
+                <h3>Prodct Details</h3>
+                <p>Step up your shoe game with the Jet Black Chunky Monk Strap Shoes. These sleek shoes feature lace-up detailing and a chunky sole for ultimate style and comfort. Made from durable polyurethane, these shoes are built to last.</p>
+            </div>
+        </div>
+     </div>
+     <!--------title------------->
+      <div class="small-container">
+        <div class="row-row-2">
+            <h2>Related Products</h2>
+            <p>View more</p>
+
+        </div>
+      </div>
+
+
+    
+        <!-------products------------>
+        <div class="small-container">
+                 <div class="row">
+                <div class="col-4">
+                    <img src="redbat unisex tonal brown cap.png">
+                    <p>Redbat Tonal Brown Cap/ Unisex</p>
+                       <div class="rating">
+                        <img src="rating star.webp" weight="25px">
+                       </div>
+                    <p>R249.95</p>
+                </div>
+                </div>
+                </div>
+                <div class="row">
+                <div class="col-4">
+                    <img src="redbat skinny jean men.png">
+                    <p>Redbat Skinny Jeans/Men</p>
+                       <div class="rating">
+                        <img src="rating-stars-icon-review-product-collection-icon-design-game-ui-banner-design-app_143407-1703.avif" weight="25px">
+                    <p>R299.99</p>
+                       </div>
+            <div class="row">
+                <div class="col-4">
+                    <img src="nike tracksuit women.png">
+                    <p>Nike Women's Nsw CIS+ Fleece HR Pant Wide Sanddrift Beige Tracktop/ Ladies</p>
+                    <div class="rating">
+                        <img src="rating star.webp" weight="25px">
+                        <p>R200.99</p>
+                    </div>
+            </div>
+        </div>
+     </div>         
+           <!-----footer------->
+
+           <div class="footer">
+            <div class="container">
+                <div class="row">
+                  <div class="footer-col-1">
+                    <h3>Download Our APP</h3>
+                    <p>Download our App for android and ios mobile phone.</p>
+                    <div class="app-logo">
+                    <img src="google play.webp">
+                    <img src="apple store.webp">
+                    </div>
+                  </div>
+                  <div class="footer-col-2">
+                    <img src="OIP logo sportscene.webp">
+                    <p> Our Purpose is to make people stylish and confident in every way we can with our clothes.</p>
+                </div>
+                 <div class="footer-col-3">
+                    <h3>Useful links</h3>
+                     <ul>
+                        <li>Coupons</li>
+                        <li>Blog Post</li>
+                        <li>Retun Policy</li>
+                        <li>Join Affiliate</li>
+                     </ul>
+            </div>
+            <div class="footer-col-4">
+                    <h3>Follow Us</h3>
+                     <ul>
+                        <li>Instagram</li>
+                        <li>Twitter</li>
+                        <li>Facebook</li>
+                        <li>Instagram</li>
+                     </ul>
+            </div>
+            </div>
+            <hr>
+            <p class="copyright">Copyright Foshini Retail Group(Pty)Ltd.All rights reserved.</p>
+           </div>
+     </div>
+     <!--------js for toogle menu----------->
+     <script>
+        var MenuItems = document.getElementById("MenuItems");
+
+        MenuItems.style.maxHeight = "0px";
+
+        function menutoggle(){
+            if(MenuItems.style.maxHeight == "0px"){
+                MenuItems.style.maxHeight = "200px";
+            }
+            else
+            {
+                MenuItems.style.maxHeight = "0px";
+            }
+        }
+     </script>
+
+     <!------js for product gallery--------->
+
+     <script>
+        var ProductImg = document. getElementById("ProductImg");
+        var ProductImg = document. getElementByClass("small-ing");
+
+        SmallImg[0]. onclick = function()
+        {
+            ProductImg.scr = SmallImg[0]. src;
+        }
+        SmallImg[1]. onclick = function()
+        {
+            ProductImg.scr = SmallImg[1]. src;
+        }
+        SmallImg[2]. onclick = function()
+        {
+            ProductImg.scr = SmallImg[2]. src;
+        }
+        SmallImg[3]. onclick = function()
+        {
+            ProductImg.scr = SmallImg[3]. src;
+        }
+        SmallImg[4]. onclick = function()
+        {
+            ProductImg.scr = SmallImg[4]. src;
+        }
+
+     </script>
+
+
+
+     </div>
+    </body>
+</html>
